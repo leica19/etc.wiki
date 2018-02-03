@@ -4,6 +4,10 @@
 
 https://simplejson.readthedocs.io/en/latest/
 
+### requests
+
+http://docs.python-requests.org/en/master/
+
 # Django
 
 # atom
