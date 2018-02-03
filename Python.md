@@ -13,3 +13,9 @@ http://docs.python-requests.org/en/master/
 # atom
 
 https://qiita.com/sue_charo/items/dbc525dd5f39bdb8403c
+
+# 規約
+
+## pep8
+
+http://pep8-ja.readthedocs.io/ja/latest/
