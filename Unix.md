@@ -2,6 +2,6 @@
 
 # bash
 
-## currentディレクションのファイル検索
+### currentディレクションのファイル検索
 find -name ""
 
