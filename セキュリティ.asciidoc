@@ -1,3 +1,15 @@
 # セキュリティキャンプ
 
 http://www.security-camp.org/index.html
+
+# OWASP
+
+https://www.owasp.org/index.php/Japan
+
+# what's waf
+
+https://www.canon-its.co.jp/products/siteguard/waf/
+
+# what's CSP
+
+https://developer.mozilla.org/ja/docs/Web/HTTP/CSP
