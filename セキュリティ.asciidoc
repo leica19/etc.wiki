@@ -6,7 +6,7 @@ http://www.security-camp.org/index.html
 
 https://www.owasp.org/index.php/Japan
 
-# what's waf
+# what's WAF
 
 https://www.canon-its.co.jp/products/siteguard/waf/
 
