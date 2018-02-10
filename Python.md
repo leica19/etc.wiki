@@ -19,3 +19,7 @@ https://qiita.com/sue_charo/items/dbc525dd5f39bdb8403c
 ## pep8
 
 http://pep8-ja.readthedocs.io/ja/latest/
+
+# No module namedって言われたとき。。。
+
+http://web.plus-idea.net/2017/05/python-import-error-no-module-name/
