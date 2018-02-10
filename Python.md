@@ -10,6 +10,10 @@ http://docs.python-requests.org/en/master/
 
 # Django
 
+# Flask
+
+http://www.yoheim.net/blog.php?q=20160505
+
 # atom
 
 https://qiita.com/sue_charo/items/dbc525dd5f39bdb8403c
