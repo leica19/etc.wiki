@@ -34,6 +34,7 @@ https://qiita.com/hide-tono/items/0886e95ed88b9945e0ec
 
 http://neuro-educator.com/mlearn1/
 
+http://sosui.sakura.ne.jp/wp/post-6367
 # Django
 
 # Flask
