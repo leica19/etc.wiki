@@ -10,6 +10,10 @@ http://docs.python-requests.org/en/master/
 
 # pandas
 
+## DataFrame基礎
+
+https://pythondatascience.plavox.info/pandas/pandas%E3%81%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86
+
 ## lambdaあたりのごにょごにょ
 
 http://sinhrks.hatenablog.com/entry/2014/11/15/230705
