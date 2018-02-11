@@ -32,6 +32,8 @@ http://www.atmarkit.co.jp/ait/articles/1711/02/news015.html
 
 https://qiita.com/hide-tono/items/0886e95ed88b9945e0ec
 
+http://neuro-educator.com/mlearn1/
+
 # Django
 
 # Flask
