@@ -24,6 +24,10 @@ http://sinhrks.hatenablog.com/entry/2014/11/15/230705
 
 https://algorithm.joho.info/programming/python/numpy-foundation/
 
+# matplotlib
+
+http://programming-study.com/technology/python-matplotlib/
+
 # Django
 
 # Flask
