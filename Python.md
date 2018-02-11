@@ -8,6 +8,12 @@ https://simplejson.readthedocs.io/en/latest/
 
 http://docs.python-requests.org/en/master/
 
+# pandas
+
+## lambdaあたりのごにょごにょ
+
+http://sinhrks.hatenablog.com/entry/2014/11/15/230705
+
 # Django
 
 # Flask
