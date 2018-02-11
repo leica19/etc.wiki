@@ -18,6 +18,12 @@ https://pythondatascience.plavox.info/pandas/pandas%E3%81%A7%E3%83%87%E3%83%BC%E
 
 http://sinhrks.hatenablog.com/entry/2014/11/15/230705
 
+# NumPy
+
+## 配列
+
+https://algorithm.joho.info/programming/python/numpy-foundation/
+
 # Django
 
 # Flask
