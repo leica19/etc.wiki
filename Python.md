@@ -28,6 +28,8 @@ https://algorithm.joho.info/programming/python/numpy-foundation/
 
 http://programming-study.com/technology/python-matplotlib/
 
+http://www.atmarkit.co.jp/ait/articles/1711/02/news015.html
+
 # Django
 
 # Flask
