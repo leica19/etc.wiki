@@ -27,3 +27,9 @@ https://qiita.com/yshi12/items/6d30010b353b084b3749
 入力データに対して最適化する際に正則化項を加えることで、既知の教師データの影響を受けすぎないようにする。
 
 モデルをシンプルにするための補正項。
+
+# edX
+
+highly recommended
+
+https://www.edx.org/course/machine-learning-columbiax-csmm-102x-0
