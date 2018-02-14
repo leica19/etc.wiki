@@ -2,7 +2,7 @@
 
 # bash
 
-### currentディレクションのファイル検索
+### currentディレクトリのファイル検索
 find -name ""
 
 # ubuntu 17.10 
