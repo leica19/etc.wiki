@@ -1,3 +1,9 @@
+# パッケージ管理
+
+## pip
+
+http://www.task-notes.com/entry/20150810/1439175600
+
 # モジュール
 
 ### simplejson
