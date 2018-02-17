@@ -89,3 +89,7 @@ SVM などに一般的に用いられる損失関数である。ヒンジ損失�
 highly recommended
 
 https://www.edx.org/course/machine-learning-columbiax-csmm-102x-0
+
+# あるいはコーセラ
+
+Prof. Andrew Ngのcourse
