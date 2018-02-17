@@ -24,6 +24,10 @@ https://qiita.com/yshi12/items/6d30010b353b084b3749
 
 ## 用語
 
+### Prof. Andrew Ng
+
+https://en.wikipedia.org/wiki/Andrew_Ng
+
 ### 転移学習
 
 https://qiita.com/icoxfog417/items/48cbf087dd22f1f8c6f4
