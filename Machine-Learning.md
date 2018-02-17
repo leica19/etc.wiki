@@ -24,6 +24,10 @@ https://qiita.com/yshi12/items/6d30010b353b084b3749
 
 ## 用語
 
+### 転移学習
+
+https://qiita.com/icoxfog417/items/48cbf087dd22f1f8c6f4
+
 ### 一括学習
 
 重みの計算のためにすべての教師データを必要とし、全データを用いて最適な重みを計算する。
