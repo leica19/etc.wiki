@@ -1,5 +1,9 @@
 # システム設計
 
+## モデル選定(scikit-learnチュートリアルより)
+
+https://qiita.com/nazoking@github/items/de71ad4e50ab79d998e2
+
 ## 予測誤りをどこで吸収するかを考える
 
 ## 精度が出ないときにやること
