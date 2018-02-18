@@ -28,6 +28,8 @@ https://qiita.com/nazoking@github/items/de71ad4e50ab79d998e2
 
 ・ユーザー行動ログ
 
+どうしてもデータ量が膨らみやすい。
+
 ## (ハイパー)パラメーターチューニングの手法
 
 ### grid search
