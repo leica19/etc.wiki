@@ -4,6 +4,14 @@
 
 https://qiita.com/nazoking@github/items/de71ad4e50ab79d998e2
 
+## (ハイパー)パラメーターチューニングの手法
+
+### grid search
+
+### random search
+
+grid searchの一種
+
 ## 予測誤りをどこで吸収するかを考える
 
 ## 精度が出ないときにやること
