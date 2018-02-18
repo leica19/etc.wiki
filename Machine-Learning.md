@@ -18,6 +18,12 @@ grid searchの一種
 
 https://qiita.com/junichiro/items/7e2842c7afba2407c49b
 
+## k-NN
+
+・基本的に全データとの距離計算をする必要があるため、予測計算に時間がかかる。
+
+特徴量Aより特徴量Bが平均して１０倍大きいなど、データの軸ごとのスケールが大きく違うとうまく学習ができない。ので、特徴間のスケールを揃える必要がある。
+
 ## SVM
 
 ・バッチ学習でもオンライン学習でも可能
@@ -34,7 +40,7 @@ https://qiita.com/junichiro/items/7e2842c7afba2407c49b
 
 https://qiita.com/yshi12/items/6d30010b353b084b3749
 
-## 用語
+# 用語
 
 ## 誤差逆伝播法
 
