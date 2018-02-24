@@ -1,3 +1,9 @@
+# install
+
+### ubuntu
+
+http://docs.docker.jp/linux/step_one.html
+
 # push時の注意
 
 タグでエイリアスをつけて、そのエイリアス名でpushしないとエラーになる。
