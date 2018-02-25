@@ -153,3 +153,9 @@ https://www.edx.org/course/machine-learning-columbiax-csmm-102x-0
 # あるいはコーセラ
 
 Prof. Andrew Ngのcourse
+
+# その他
+
+生データの肌感覚があるとないのでは、分析効率が全く違います。
+
+肌感覚がないと実行結果の異常に気づくことが難しいため、生データを眺める時間は絶対に必要。
