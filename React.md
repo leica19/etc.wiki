@@ -18,7 +18,7 @@ https://reactjs.org/docs/react-api.html
 
 # 用語
 
-## Class Component
+### Class Component
 
 stateがある。
 
