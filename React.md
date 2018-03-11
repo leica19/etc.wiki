@@ -15,3 +15,11 @@ https://reactjs.org/docs/react-api.html
 アプリの状態はコンポーネントから参照することができますが、直接変更することはできません。Actionをdispatchすることが、アプリの状態を変更する唯一の方法です。これにより、データの流れが完全に一方向となり、余計な副作用が生まれにくくなります。
 
 ### Changes are made with pure functions
+
+# 用語
+
+## Class Component
+
+stateがある。
+
+ライフサイクルメソッドという特殊なメソッドを定義することができる。
