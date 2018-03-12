@@ -23,3 +23,9 @@ https://reactjs.org/docs/react-api.html
 stateがある。
 
 ライフサイクルメソッドという特殊なメソッドを定義することができる。
+
+# ideas
+
+### Component
+
+https://speakerdeck.com/mukai21/reactfalsekonponentozuo-cheng-woxiao-lu-hua-siyou
