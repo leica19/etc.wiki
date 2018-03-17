@@ -16,6 +16,10 @@ https://reactjs.org/docs/react-api.html
 
 ### Changes are made with pure functions
 
+## React + Redux
+
+https://qiita.com/mpyw/items/a816c6380219b1d5a3bf
+
 # 用語
 
 ### Class Component
