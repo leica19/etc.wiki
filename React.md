@@ -20,6 +20,10 @@ https://reactjs.org/docs/react-api.html
 
 https://qiita.com/mpyw/items/a816c6380219b1d5a3bf
 
+## 
+
+https://qiita.com/toshi1127/items/37924faba5d57f397905
+
 # 用語
 
 ### Class Component
