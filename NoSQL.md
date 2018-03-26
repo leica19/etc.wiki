@@ -53,3 +53,9 @@ DataStax OpsCenter
 ## トレーニング
 
 https://academy.datastax.com/
+
+# Amazon DynamoDB
+
+## できないこと
+
+### AWS以外のクラウド環境やオンプレミス環境では動かせない。
