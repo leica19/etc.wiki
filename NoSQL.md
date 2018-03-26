@@ -102,4 +102,38 @@ https://docs.mongodb.com/manual/
 
 # Couchbase 
 
+## 特徴
+
+### JSONに対するSQLライクなクエリ言語
+
+### 高機能なキャッシュ
+
+### リアルタイムなデータ分析
+
+### コンテンツのメタデータストア
+
+## できないこと
+
+### 複数のキーにまたがったトランザクション管理
+
+単一のキーに対する更新はアトミックに可能
+
+### スキーマチェック
+
+アプリ側で管理する必要がある
+
+### データ更新時のデータベース側で処理を実行するトリガー機能
+
+Kafkaを使うなど。
+
+## トレーニング
+
+https://www.couchbase.com/get-started
+
+### docs
+
+https://developer.couchbase.com/guides-and-references
+
+https://training.couchbase.com/online
+
 # Neo4j
