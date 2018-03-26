@@ -49,3 +49,7 @@ Try Redis
 ## 視覚ツール
 
 DataStax OpsCenter
+
+## トレーニング
+
+https://academy.datastax.com/
