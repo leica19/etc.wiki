@@ -10,6 +10,18 @@
 
 ### グラフDB
 
+## NoSQLでは解決できないRDBの課題
+
+### バッチ処理性能の向上
+
+### データローディングの処理性能向上
+
+## NoSQLで解決が期待できるRDB
+
+### クエリ：検索の性能向上やデータレイテンシの改善
+
+### 初期導入コストの削減
+
 # Redis
 
 ## できないこと
@@ -137,3 +149,13 @@ https://developer.couchbase.com/guides-and-references
 https://training.couchbase.com/online
 
 # Neo4j
+
+# 選び方
+
+## 小規模なキーバリューならRedis
+
+## マルチデータセンタでどこでも書き込めるようにしたいならCouchbase
+
+## 柔軟なデータ分散やレンジ指定クエリを早くしたいならMongoDB
+
+## Hadoopと一種ならHBase
