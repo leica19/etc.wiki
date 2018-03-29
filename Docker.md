@@ -21,3 +21,7 @@ ctrlを押した状態でP、Qを順番に押す。
 ### error: unpacking of archive failed on file /usr/sbin/で死んだとき
 
 https://qiita.com/kaakaa_hoe/items/602f0cef1fa50ebdcbfc
+
+# tensor
+
+https://github.com/tensorflow/tensorflow/tree/master/tensorflow/tools/docker
