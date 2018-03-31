@@ -71,3 +71,7 @@ http://pep8-ja.readthedocs.io/ja/latest/
 # No module namedって言われたとき。。。
 
 http://web.plus-idea.net/2017/05/python-import-error-no-module-name/
+
+# Anaconda
+
+https://pythondatascience.plavox.info/python%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/anaconda-ubuntu-linux
