@@ -13,3 +13,11 @@ https://www.canon-its.co.jp/products/siteguard/waf/
 # what's CSP
 
 https://developer.mozilla.org/ja/docs/Web/HTTP/CSP
+
+# xss
+
+## 反射型
+
+HTTPリクエスト中に含まれる攻撃コードがそのままWebページ上で動作するXSS。
+典型的には検索フォームなど、GETリクエストのパラメータ中に含まれるscriptタグがWebページ上で動作するものなどが挙げられる。(先に紹介したサンプルもこの反射型XSSに分類される)
+特定のクエリに対してのみ動作するXSSなので、攻撃者は何らかの手段を用いて標的を特定のURLに誘導しなければならない。
