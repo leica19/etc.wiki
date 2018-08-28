@@ -1,6 +1,12 @@
 # ref
 
+## api
 https://reactjs.org/docs/react-api.html
+
+## 
+http://www.tohoho-web.com/ex/react.html
+
+https://qiita.com/morrr/items/c32a4916d55373b64c70
 
 # Redux
 
