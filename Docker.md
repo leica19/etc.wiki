@@ -56,6 +56,8 @@ ENV foo /bar
 
 WORKDIR $foo
 
+### VOLUME で作成したボリュームは rm -v で削除可能
+
 # tensor
 
 https://github.com/tensorflow/tensorflow/tree/master/tensorflow/tools/docker
