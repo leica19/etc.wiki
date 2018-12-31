@@ -58,6 +58,10 @@ WORKDIR $foo
 
 ### VOLUME で作成したボリュームは rm -v で削除可能
 
+コンテナを削除 rm する際に -v オプションを付与するとボリュームも削除されます。
+
+$ docker rm -v コンテナ名
+
 # tensor
 
 https://github.com/tensorflow/tensorflow/tree/master/tensorflow/tools/docker
